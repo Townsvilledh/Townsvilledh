@@ -19,3 +19,6 @@ I am opening 50 Founding Supporter spots for people who want to stand behind shi
 - Start here: https://bitcoin-or-nothing.pages.dev/supporter
 
 You are backing a person and the products he has already shipped — not a promise. Nothing here is promised that I cannot give.
+
+Read the whole story on Paragraph: https://paragraph.com/@kanugideontownsville@gmail.com/i-built-a-wallet-an-ai-agent-and-a-music-studio-from-badagry
+
