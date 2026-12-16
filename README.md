@@ -23,7 +23,7 @@ Founding Supporter is support for building Fluid. It is not a deposit, not an in
 
 **Milestone 1 — ₦1,500,000 gross (~$1,082):** ₦300,000 founder upkeep so I can keep building full-time, and up to ₦1,200,000 for legal groundwork — Nigerian counsel opinion (capped ₦750,000), CAC registration (~₦19,200), passport (~₦100,000), KYB application pack for hosted ramp partners (~₦50,000), and NDPC data registration (~₦265,000) only if counsel confirms it applies. Tax ID and SCUML are free. Receipts published in the supporters channel.
 
-Plainly: this buys the right to apply to hosted ramp partners (Paycrest, Fonbnk, Bitnob, Mt Pelerin) and a lawyer's boundary map. CAC is an identity document for partner applications — it is not a financial licence, not permission to run P2P, and not permission to hold anyone's money. Partner approval is the partner's decision, guaranteed nowhere. A corridor is claimed live only after approval, integration, and a tested delivery.
+Plainly: this buys the right to apply to hosted ramp partners (Paycrest, Fonbnk, Bitnob; Mt Pelerin cannot currently serve Nigeria) and a lawyer's boundary map. CAC is an identity document for partner applications — it is not a financial licence, not permission to run P2P, and not permission to hold anyone's money. Partner approval is the partner's decision, guaranteed nowhere. A corridor is claimed live only after approval, integration, and a tested delivery.
 
 Supporters get: private supporters Telegram channel, supporter wall and founding status, and one setup session.
 
