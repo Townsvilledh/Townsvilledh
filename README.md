@@ -9,18 +9,41 @@ I am a music producer and sound engineer from Badagry, Lagos, Nigeria, building 
 - **[Tra-ap studio](https://tra-ap.pages.dev) — live.** A working music studio in the browser: create and produce your tracks.
 - **Tra-ap complete — being built, not live yet.** The full artist home: create in the studio, distribute your music, communicate and socialise with your audience, and mint and earn royalties in Bitcoin, with Fluid as the native wallet. No launch date is promised.
 
-## Founding Supporters — unlimited backers, any amount
+## Founding Supporters — you get 100% back, complete
 
-No 50-person cap. Every backer has their own quota: the exact amount they put into the basket, recorded at its USDT value with a receipt. Test what is live first, then decide.
+Unlimited backers, any amount. No 50-person cap. Test what is live first, then decide.
 
-The basket, simply: all of it into one basket wallet. 20% goes to Ethuram, the founder, sent to Ethuram's wallet for his upkeep and support, so he can keep building full-time. 80% stays held in the basket in stablecoins as capital for every need that arises: Lubrica, the engine that powers the on-ramp and off-ramp, seeding more float, licensing/registration, and whatever else the platform needs. The basket is replenished by Fluid/Lubrica fees. Basket holdings and receipts are published to the supporters group.
+**Put $100 in, get $100 back.** Every backer is refunded 100% of what they put in — complete, the full amount. Your quota is the exact amount you put in, recorded with a receipt, and that full amount is what comes back to you.
 
-Your funds are refundable — withdrawable any time, by contract: 1–35% of your quota immediate, above 35–50% after 3 days, above 50–100% after 7 days. Same tiers bind Ethuram. Contract goes live only after contract + legal gates pass; until then sending is backing/support, not a deposit.
+The 20/80 split is only how the money is put to work while it is in the basket. It never reduces what you get back:
 
-Voting: your voting power is your quota's percentage of the basket at the moment a vote opens. Ethuram votes with his own quota only — no founder bloc. Founder proposes with capital on ground and amount/purpose; yes beats no of voting power cast; receipt published after the spend.
+- **20% supports Ethuram, the founder**, so he can keep building full-time — held as BTC at his end.
+- **80% is the ecosystem fund** for Fluid, Lille, Tra-ap and Lubrica: building, licensing/registration, float, and whatever else the ecosystem needs.
 
-Backers, not investors: no equity, no promised returns. Supporters get a private group, a place on the supporter wall, a roadmap vote, and personal setup help. Payment only through Fluid wallet, as your first onboarding step — create your wallet at https://fluidwallet.dpdns.org, then send any amount to username **ethuram**. If you lose your seed phrase, you lose your wallet account and everything in it — keep it securely.
+Backing lives in **your own Lubrica section inside Fluid, under the contract and your own keys** — your basket and your quota stay visible to you. Nobody else's keys can reach your quota.
+
+**Withdrawing your money — by contract, any time:**
+
+- Up to **35%** of your quota: **immediate**
+- Above **35% up to 50%**: after **3 days**
+- Above **50% up to 100%**: after **7 days**
+
+The same tiers bind Ethuram.
+
+**How spending is decided:** votes happen in the private Telegram channel for supporters. Your voting power is your quota's proportion of the basket when a vote opens; Ethuram votes with his own quota only — no founder bloc. A spend is proposed with the capital on ground and the exact amount and purpose — for example, CAC registration at ₦18,500 — and passes when yes beats no of the voting power cast. An approved spend is drawn in proportion to each backer's quota, the receipt is published after the spend, and **Fluid/Lubrica fees replenish the basket 100%**, so every quota is made whole again. Lubrica's proposed P2P fee is **0.5% per completed transaction**, part of the fees that refill the basket.
+
+**When backing closes:** once the ecosystem feeds itself from its own fees, backing closes and **every backer is refunded 100%** — the complete amount they put in.
+
+**The honest gate:** this mechanism goes live only after the contract and legal gates pass. Until then, backing is support, not a deposit, and no live on-chain vote is claimed. Backers, not investors: no equity, no promised returns. Supporters get the private Telegram channel, a place on the supporter wall, a roadmap vote, and personal setup help.
+
 Start here: https://bitcoin-or-nothing.pages.dev/supporter
+
+Create your Fluid wallet at https://fluidwallet.dpdns.org — backing is through Fluid, as your first onboarding step. **Seed-phrase warning:** if you lose your seed phrase, you lose your wallet account and everything in it. Keep it securely, and never share it with anyone.
 
 Read the whole story on Paragraph: https://paragraph.com/@kanugideontownsville@gmail.com/i-built-a-wallet-an-ai-agent-and-a-music-studio-from-badagry
 
+## Find me
+
+- X: [@Bitcoinornatin](https://x.com/Bitcoinornatin)
+- Telegram: [t.me/bitcoinornothing](https://t.me/bitcoinornothing)
+- Nostr: [npub14mnzlpaky75wam5j6hn46ma0nlkjq95ghexuxcdlvdpefxge6pusuetss0](https://primal.net/p/npub14mnzlpaky75wam5j6hn46ma0nlkjq95ghexuxcdlvdpefxge6pusuetss0)
